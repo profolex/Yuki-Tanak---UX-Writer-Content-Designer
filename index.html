@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yuki Tanaka - UX Writer & Content Designer Portfolio. Crafting clear, helpful, and human product experiences. Based in Tokyo, Japan.">
+  <title>Yuki Tanaka | UX Writer & Content Designer</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="sticky-nav">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Yuki Tanaka Home">YT<span class="dot">.</span></a>
+      <nav class="nav-menu" id="nav-menu" role="navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm resume-btn" onclick="openResumeModal()">Download Resume</button>
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu" aria-controls="nav-menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-location-badge">
+            <svg class="icon-location" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Tokyo, Japan</span>
+          </div>
+          <h1 class="hero-title">Yuki Tanaka</h1>
+          <p class="hero-subtitle">UX Writer / Content Designer</p>
+          <p class="hero-tagline">Writing product experiences that feel clear, helpful, and human at every step.</p>
+          
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Read Case Studies</a>
+            <button class="btn btn-secondary resume-btn" onclick="openResumeModal()">Download Resume</button>
+          </div>
+          
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years in UX writing & content design</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">16</span>
+              <span class="stat-label">Product flows clarified</span>
+            </div>
+            <div class="stat-card font-indigo">
+              <span class="stat-number">22%</span>
+              <span class="stat-label">Reduction in support tickets</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="editorial-portrait-wrapper">
+            <!-- Portrait Image -->
+            <img class="editorial-portrait-img" src="assets/yuki_portrait.png" alt="Yuki Tanaka portrait">
+            
+            <!-- Floating UI elements (Microcopy samples) -->
+            <div class="floating-card card-bad-copy shadow-sm">
+              <span class="bad-dot"></span>
+              <strong>Error 403: Denied</strong>
+              <p class="crossed-out">Access is forbidden.</p>
+            </div>
+            
+            <div class="floating-card card-good-copy shadow-sm svg-animate-pulse">
+              <span class="good-dot"></span>
+              <strong>Updated Recovery Link</strong>
+              <p>Check your inbox. We sent a new link to verify your email.</p>
+            </div>
+            
+            <div class="floating-card card-btn-copy shadow-sm">
+              <span>Let’s Collaborate →</span>
+            </div>
+            
+            <div class="floating-card card-badge-copy">
+              <span>✦ Clear & Human</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container grid-2">
+        <div class="about-intro">
+          <h2 class="section-title">About Yuki</h2>
+          <p class="about-lead-text">Yuki Tanaka is a UX writer and content designer who helps digital products communicate with precision, warmth, and consistency.</p>
+          <p class="about-body-text">She focuses on the language that appears inside products—onboarding messages, empty states, system feedback, error copy, and navigation labels—making sure each word supports the user journey.</p>
+          <p class="about-body-text">Her background includes fintech, health tech, and productivity tools. Yuki works closely with product designers, researchers, and engineers to craft content that improves comprehension, reduces friction, and supports brand voice without getting in the way of usability.</p>
+        </div>
+        
+        <div class="about-strengths">
+          <h3 class="about-strengths-title">Core Strengths</h3>
+          <p class="strengths-caption">Hover to see how these strengths solve design friction.</p>
+          <div class="strengths-list">
+            <div class="strength-card" data-strength="copywriting">
+              <div class="strength-header">
+                <span class="strength-icon">✍️</span>
+                <h4>UX Copywriting</h4>
+              </div>
+              <p class="strength-desc">Writing concise, actionable interface text that guides users smoothly through interactive steps.</p>
+              <div class="strength-tooltip"><strong>Example:</strong> Replacing a generic "Click to check configuration options" with "Review settings".</div>
+            </div>
+            
+            <div class="strength-card" data-strength="systems">
+              <div class="strength-header">
+                <span class="strength-icon">⚙️</span>
+                <h4>Content Systems</h4>
+              </div>
+              <p class="strength-desc">Building scalable components, reusable copy blocks, and localized vocabularies for product alignment.</p>
+              <div class="strength-tooltip"><strong>Example:</strong> Defining global modal structures and error templates in Figma libraries.</div>
+            </div>
+            
+            <div class="strength-card" data-strength="tone">
+              <div class="strength-header">
+                <span class="strength-icon">🗣️</span>
+                <h4>Tone and Voice</h4>
+              </div>
+              <p class="strength-desc">Adapting product vocabulary to match the brand character and the emotional state of the user.</p>
+              <div class="strength-tooltip"><strong>Example:</strong> Softening language in high-stress checkout screens to reassure the customer.</div>
+            </div>
+            
+            <div class="strength-card" data-strength="microcopy">
+              <div class="strength-header">
+                <span class="strength-icon">🔍</span>
+                <h4>Microcopy Design</h4>
+              </div>
+              <p class="strength-desc">Refining small, impactful details like button text, toast alerts, helper text, and error states.</p>
+              <div class="strength-tooltip"><strong>Example:</strong> Changing "Username taken" to "This username is already claimed. Try adding a number?"</div>
+            </div>
+            
+            <div class="strength-card" data-strength="collab">
+              <div class="strength-header">
+                <span class="strength-icon">🤝</span>
+                <h4>Cross-functional Collaboration</h4>
+              </div>
+              <p class="strength-desc">Co-designing with researchers, PMs, and engineering leads from concept mapping to release QA.</p>
+              <div class="strength-tooltip"><strong>Example:</strong> Hosting review sessions to ensure engineering error codes match user-facing strings.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Makeover Feature -->
+    <section class="makeover-section scroll-reveal">
+      <div class="container">
+        <div class="makeover-header text-center">
+          <span class="section-label">Interactive Demo</span>
+          <h2 class="section-title">The UX Writing Makeover</h2>
+          <p class="section-subtitle">Real examples of confusing interface copy redesigned for clarity, trust, and usability.</p>
+        </div>
+        
+        <div class="makeover-showcase">
+          <div class="makeover-tabs">
+            <button class="makeover-tab active" data-flow="onboarding">Onboarding Tooltip</button>
+            <button class="makeover-tab" data-flow="error">System Error State</button>
+            <button class="makeover-tab" data-flow="recovery">Account Recovery flow</button>
+          </div>
+          
+          <div class="makeover-card-container">
+            <div class="makeover-comparison" id="makeover-widget">
+              <!-- Comparison screen column A: Before -->
+              <div class="comparison-column before-state">
+                <div class="comparison-header">
+                  <span class="badge badge-error">❌ Original Copy</span>
+                  <p class="state-comment">Confusing, passive, or overly complex language</p>
+                </div>
+                <div class="mockup-screen">
+                  <div class="mockup-window">
+                    <div class="mockup-header-dots"><span></span><span></span><span></span></div>
+                    <div class="mockup-body" id="before-content">
+                      <!-- Filled via JS -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Divider line -->
+              <div class="comparison-divider">
+                <span class="divider-line"></span>
+                <span class="divider-badge">VS</span>
+              </div>
+              
+              <!-- Comparison screen column B: After -->
+              <div class="comparison-column after-state">
+                <div class="comparison-header">
+                  <span class="badge badge-success">✓ Yuki's Design</span>
+                  <p class="state-comment">Clear, helpful, actionable, and human copy</p>
+                </div>
+                <div class="mockup-screen">
+                  <div class="mockup-window highlight-indigo">
+                    <div class="mockup-header-dots"><span></span><span></span><span></span></div>
+                    <div class="mockup-body" id="after-content">
+                      <!-- Filled via JS -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="makeover-explanation" id="makeover-explain">
+              <!-- Explanatory bullets filled via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="container">
+        <div class="skills-header text-center">
+          <span class="section-label font-indigo">Capabilities</span>
+          <h2 class="section-title">Skills & Tools Matrix</h2>
+          <p class="section-subtitle">A breakdown of tools and methods. Click on a chip to see which project relies on it.</p>
+        </div>
+        
+        <div class="skills-wrapper">
+          <div class="skills-column">
+            <h3 class="skills-subheading">Strengths Cards</h3>
+            <div class="skills-chips-grid" id="strengths-chips">
+              <button class="chip strength-chip" data-skill="plain-language">Plain-language writing</button>
+              <button class="chip strength-chip" data-skill="content-strategy">Content strategy</button>
+              <button class="chip strength-chip" data-skill="interface-clarity">Interface clarity</button>
+              <button class="chip strength-chip" data-skill="accessibility">Accessibility-aware language</button>
+              <button class="chip strength-chip" data-skill="collaboration">Product collaboration</button>
+              <button class="chip strength-chip" data-skill="governance">Terminology governance</button>
+            </div>
+          </div>
+          
+          <div class="skills-column">
+            <h3 class="skills-subheading">Core Tools & Methods</h3>
+            <div class="skills-chips-grid" id="tools-chips">
+              <button class="chip tool-chip" data-skill="figma">Figma</button>
+              <button class="chip tool-chip" data-skill="content-audits">Content Audits</button>
+              <button class="chip tool-chip" data-skill="ux-writing">UX Writing</button>
+              <button class="chip tool-chip" data-skill="style-guides">Style Guides</button>
+              <button class="chip tool-chip" data-skill="voice-systems">Voice Systems</button>
+              <button class="chip tool-chip" data-skill="journey-mapping">Journey Mapping</button>
+              <button class="chip tool-chip" data-skill="usability-testing">Usability Testing</button>
+              <button class="chip tool-chip" data-skill="ia">Information Architecture</button>
+              <button class="chip tool-chip" data-skill="error-messaging">Error Messaging</button>
+              <button class="chip tool-chip" data-skill="localization">Localization Readiness</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skills-feedback-message" id="skills-feedback" style="display: none;">
+          <span class="feedback-text">Filter active: Projects matching this skill are highlighted below.</span>
+          <button class="clear-filter-btn" onclick="clearSkillFilter()">Reset Filter ×</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="container">
+        <div class="projects-header">
+          <div>
+            <span class="section-label">Case Studies</span>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+          <p class="projects-lead">Detailed breakdowns of copy interventions, testing procedures, and business outcomes.</p>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" id="project-clearpath" data-skills="figma,ux-writing,usability-testing,plain-language,interface-clarity,collaboration,journey-mapping">
+            <div class="project-meta">
+              <span class="project-number">01</span>
+              <span class="project-duration">Case Study</span>
+            </div>
+            <h3 class="project-title">ClearPath Onboarding Rewrite</h3>
+            <p class="project-summary">Rewrote the onboarding sequence for a mobile app to simplify language, improve cognitive load, and reduce drop-off.</p>
+            
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">UX Writing</span>
+              <span class="tag">Usability Testing</span>
+            </div>
+            
+            <div class="project-impact">
+              <div class="impact-stat">
+                <span class="impact-num">+18%</span>
+                <span class="impact-lbl">Completion rate increase</span>
+              </div>
+              <div class="impact-stat">
+                <span class="impact-num">Low</span>
+                <span class="impact-lbl">Clarification dropouts</span>
+              </div>
+            </div>
+            
+            <button class="btn-text-arrow" onclick="openProjectModal('clearpath')">
+              Read Case Study 
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" id="project-calmstatus" data-skills="content-strategy,style-guides,ia,error-messaging,plain-language,interface-clarity,governance">
+            <div class="project-meta">
+              <span class="project-number">02</span>
+              <span class="project-duration">Case Study</span>
+            </div>
+            <h3 class="project-title">CalmStatus Error System</h3>
+            <p class="project-summary">Developed a structured, consistent recovery messaging system for a collaborative productivity platform to lower agent workload.</p>
+            
+            <div class="project-tags">
+              <span class="tag">Content Strategy</span>
+              <span class="tag">Style Guides</span>
+              <span class="tag">Information Architecture</span>
+            </div>
+            
+            <div class="project-impact">
+              <div class="impact-stat">
+                <span class="impact-num">-29%</span>
+                <span class="impact-lbl">Action-failed support tickets</span>
+              </div>
+              <div class="impact-stat">
+                <span class="impact-num">Unified</span>
+                <span class="impact-lbl">Error states system</span>
+              </div>
+            </div>
+            
+            <button class="btn-text-arrow" onclick="openProjectModal('calmstatus')">
+              Read Case Study 
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" id="project-voicedeck" data-skills="voice-systems,content-audits,collaboration,governance,accessibility,localization">
+            <div class="project-meta">
+              <span class="project-number">03</span>
+              <span class="project-duration">Content System</span>
+            </div>
+            <h3 class="project-title">Voice Deck for Product Teams</h3>
+            <p class="project-summary">Created a content framework, tone standards, and workshops to help multi-disciplinary teams write in a unified tone across platforms.</p>
+            
+            <div class="project-tags">
+              <span class="tag">Voice Guidelines</span>
+              <span class="tag">Content Audit</span>
+              <span class="tag">Workshop Facilitation</span>
+            </div>
+            
+            <div class="project-impact">
+              <div class="impact-stat">
+                <span class="impact-num">2x</span>
+                <span class="impact-lbl">Faster copy review cycles</span>
+              </div>
+              <div class="impact-stat">
+                <span class="impact-num">100%</span>
+                <span class="impact-lbl">Product surface consistency</span>
+              </div>
+            </div>
+            
+            <button class="btn-text-arrow" onclick="openProjectModal('voicedeck')">
+              Read Case Study 
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section scroll-reveal">
+      <div class="container grid-editorial">
+        <div class="experience-sidebar">
+          <span class="section-label">History</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="sidebar-text">Working at the intersection of design, research, and technical system flows.</p>
+        </div>
+        
+        <div class="experience-timeline">
+          <!-- Job 1 -->
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span class="job-duration">May 2022 – Present</span>
+              <span class="job-location">Tokyo, Japan</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="job-title">Senior UX Writer</h3>
+              <span class="job-company">Papertrail Digital</span>
+              <ul class="job-achievements">
+                <li>Wrote and refined in-product copy across onboarding, settings, checkout, and account recovery experiences.</li>
+                <li>Improved completion rates on key flows by simplifying labels and rewriting error states for clarity.</li>
+                <li>Established voice and content guidelines that helped teams keep product language consistent across releases.</li>
+                <li>Partnered with designers and researchers to test copy variants and validate comprehension.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span class="job-duration">Aug 2020 – Apr 2022</span>
+              <span class="job-location">Yokohama, Japan</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="job-title">Content Designer</h3>
+              <span class="job-company">Mira Health Apps</span>
+              <ul class="job-achievements">
+                <li>Created copy for patient dashboards, appointment flows, and notification systems.</li>
+                <li>Reduced confusion in high-stakes moments by improving error messages and confirmation steps.</li>
+                <li>Worked with localization partners to make content easier to adapt across regions.</li>
+                <li>Contributed to content reviews that improved usability for both mobile and desktop experiences.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Education Section -->
+    <section id="education" class="education-section scroll-reveal">
+      <div class="container grid-2">
+        <div class="education-col">
+          <h2 class="section-title">Education</h2>
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-details">
+              <h3 class="edu-degree">B.A. in Linguistics</h3>
+              <span class="edu-school">Waseda University</span>
+              <p class="edu-meta">Focus on syntax, semantics, and cognitive communication.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="certs-col">
+          <h2 class="section-title">Certifications</h2>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <span class="cert-num">01</span>
+              <div>
+                <h3 class="cert-name">UX Writing Fundamentals Certificate</h3>
+                <span class="cert-issuer">UX Content Collective</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-num">02</span>
+              <div>
+                <h3 class="cert-name">Content Strategy for Digital Products Certificate</h3>
+                <span class="cert-issuer">UX Content Collective</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-num">03</span>
+              <div>
+                <h3 class="cert-name">Accessibility in Product Language Workshop</h3>
+                <span class="cert-issuer">A11y Collective</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Highlights Section -->
+    <section class="testimonials-section scroll-reveal">
+      <div class="container">
+        <div class="testimonials-header text-center">
+          <span class="section-label">Endorsements</span>
+          <h2 class="section-title">Colleague Perspectives & Highlights</h2>
+        </div>
+        
+        <div class="testimonials-grid">
+          <!-- Quote 1 -->
+          <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p class="quote-text">Yuki has a rare ability to make product language feel both precise and kind. She bridges the gap between interface logic and human comfort.</p>
+            <div class="quote-author">
+              <span class="author-name">Product Designer</span>
+              <span class="author-company">Papertrail Digital Co-worker</span>
+            </div>
+          </div>
+          
+          <!-- Quote 2 -->
+          <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p class="quote-text">She notices the small text details that can make or break a user experience. Her systems thinking completely sped up our Figma review cycles.</p>
+            <div class="quote-author">
+              <span class="author-name">Research Lead</span>
+              <span class="author-company">Mira Health Apps Co-worker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlights-panel">
+          <h3 class="highlights-title">Work Highlights</h3>
+          <div class="highlights-grid">
+            <div class="highlight-item">
+              <span class="hl-bullet">✦</span>
+              <p>Skilled at aligning copy with product intent and user needs</p>
+            </div>
+            <div class="highlight-item">
+              <span class="hl-bullet">✦</span>
+              <p>Strong collaborator in design and research workflows</p>
+            </div>
+            <div class="highlight-item">
+              <span class="hl-bullet">✦</span>
+              <p>Experienced in writing for clarity, trust, and action</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="container grid-2">
+        <div class="contact-info">
+          <span class="section-label">Connect</span>
+          <h2 class="section-title">Let’s collaborate</h2>
+          <p class="contact-desc">Ready to improve your interface copy, build content guidelines, or streamline onboarding flows? Drop a line and let's craft a helpful journey together.</p>
+          
+          <div class="contact-methods">
+            <a href="mailto:yuki.tanaka@fictionaldomain.com" class="contact-method-item">
+              <span class="method-icon">✉</span>
+              <div>
+                <span class="method-lbl">Email Address</span>
+                <span class="method-val">yuki.tanaka@fictionaldomain.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/yuki-tanaka-demo" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+              <span class="method-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </span>
+              <div>
+                <span class="method-lbl">LinkedIn</span>
+                <span class="method-val">linkedin.com/in/yuki-tanaka-demo</span>
+              </div>
+            </a>
+            <a href="#" class="contact-method-item">
+              <span class="method-icon">🌐</span>
+              <div>
+                <span class="method-lbl">Demo Domain</span>
+                <span class="method-val">yukitanaka.content/demo</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        
+        <div class="contact-form-container">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-header">
+              <h3>Send a Message</h3>
+              <p class="form-helper">I usually respond within one business day.</p>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-name">Full Name</label>
+              <input type="text" id="form-name" name="name" placeholder="E.g., Jane Doe" required>
+              <span class="field-error-msg" id="name-error">Please enter your name.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-email">Email Address</label>
+              <input type="email" id="form-email" name="email" placeholder="E.g., jane@company.com" required>
+              <span class="field-error-msg" id="email-error">Please enter a valid email address.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-company">Company</label>
+              <input type="text" id="form-company" name="company" placeholder="E.g., Papertrail Digital">
+            </div>
+            
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your product details, challenges, or scope..." required></textarea>
+              <span class="field-error-msg" id="message-error">Please enter your message details.</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Let’s Collaborate</span>
+              <span class="btn-spinner" id="btn-spinner"></span>
+            </button>
+            
+            <!-- Success/Feedback screen in-form -->
+            <div class="form-status" id="form-status">
+              <div class="status-icon">✓</div>
+              <h4>Message Sent Successfully</h4>
+              <p>Thank you for reaching out! Yuki will get in touch with you shortly at the email address provided.</p>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="resetContactForm()">Send another message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-branding">
+        <a href="#hero" class="footer-logo">YT<span class="dot">.</span></a>
+        <p class="footer-bio-short">Writing product experiences that feel clear, helpful, and human.</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-col-links">
+          <h4>Social</h4>
+          <ul>
+            <li><a href="https://linkedin.com/in/yuki-tanaka-demo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:yuki.tanaka@fictionaldomain.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Yuki Tanaka. All rights reserved.</p>
+      <p class="disclaimer">Fictional demo portfolio website for showcase purposes only.</p>
+    </div>
+  </footer>
+
+  <!-- 1. Case Study Overlay Modal -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeProjectModal()" aria-label="Close Case Study">×</button>
+      <div class="modal-body-content" id="modal-project-content">
+        <!-- Dynamic content injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Resume Preview Overlay Modal -->
+  <div class="modal-overlay" id="resume-modal" aria-hidden="true" role="dialog" aria-labelledby="resume-title">
+    <div class="modal-card resume-card-layout">
+      <button class="modal-close" onclick="closeResumeModal()" aria-label="Close Resume Window">×</button>
+      <div class="resume-modal-header-actions">
+        <button class="btn btn-secondary btn-sm" onclick="window.print()">Print / Save PDF</button>
+        <a href="mailto:yuki.tanaka@fictionaldomain.com" class="btn btn-primary btn-sm">Inquire directly</a>
+      </div>
+      <div class="resume-paper-body" id="printable-resume">
+        <!-- Resume print format content -->
+        <div class="resume-header">
+          <div class="resume-header-left">
+            <h2 id="resume-title">Yuki Tanaka</h2>
+            <p class="resume-role">UX Writer & Content Designer</p>
+            <p class="resume-address">Tokyo, Japan | yuki.tanaka@fictionaldomain.com | linkedin.com/in/yuki-tanaka-demo</p>
+          </div>
+        </div>
+
+        <hr class="resume-line">
+
+        <div class="resume-section">
+          <h3>Professional Profile</h3>
+          <p>UX Writer & Content Designer with 4+ years of experience simplifying user experiences, creating design content guidelines, and streamlining complex software interfaces in fintech, health tech, and productivity software industries.</p>
+        </div>
+
+        <div class="resume-section">
+          <h3>Skills</h3>
+          <p><strong>Tools:</strong> Figma, Content Auditing, Journey Mapping, Usability Testing, Info Architecture</p>
+          <p><strong>Strengths:</strong> Plain-Language Design, Error Recovery Systems, Voice and Tone Frameworks, Accessibility (A11y) Guidelines, Localization Governance</p>
+        </div>
+
+        <div class="resume-section">
+          <h3>Experience</h3>
+          <div class="resume-job">
+            <div class="resume-job-meta">
+              <strong>Senior UX Writer</strong> — Papertrail Digital, Tokyo
+              <span>May 2022 – Present</span>
+            </div>
+            <ul>
+              <li>Wrote and refined in-product copy across onboarding, settings, checkout, and account recovery experiences.</li>
+              <li>Improved completion rates on key flows by simplifying labels and rewriting error states for clarity.</li>
+              <li>Established voice and content guidelines that helped teams keep product language consistent across releases.</li>
+              <li>Partnered with designers and researchers to test copy variants and validate comprehension.</li>
+            </ul>
+          </div>
+          <div class="resume-job">
+            <div class="resume-job-meta">
+              <strong>Content Designer</strong> — Mira Health Apps, Yokohama
+              <span>Aug 2020 – Apr 2022</span>
+            </div>
+            <ul>
+              <li>Created copy for patient dashboards, appointment flows, and notification systems.</li>
+              <li>Reduced confusion in high-stakes moments by improving error messages and confirmation steps.</li>
+              <li>Worked with localization partners to make content easier to adapt across regions.</li>
+              <li>Contributed to content reviews that improved usability for both mobile and desktop experiences.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h3>Education & Certifications</h3>
+          <p><strong>B.A. in Linguistics</strong> — Waseda University (Tokyo, Japan)</p>
+          <p><strong>Certifications:</strong> UX Writing Fundamentals (UX Content Collective), Content Strategy for Digital Products (UX Content Collective), Accessibility in Product Language Workshop (A11y Collective)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
